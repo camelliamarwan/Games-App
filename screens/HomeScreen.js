@@ -106,7 +106,10 @@ const HomeScreen = () => {
         horizontal
         showsHorizontalScrollIndicator={false}
         style={styles.chipsContainer}
-        contentContainerStyle={{ paddingRight: 16 }}
+        contentContainerStyle={{
+          paddingRight: 16,
+          alignItems: 'center',
+        }}
       >
         <TouchableOpacity
           style={[styles.chip, selectedGenre === '' && styles.chipActive]}
@@ -240,11 +243,15 @@ const styles = StyleSheet.create({
     marginBottom: 10,
     paddingLeft: 16,
     flexGrow: 0,
+    flexShrink: 0,
+    minHeight: 44,
   },
   chip: {
     backgroundColor: colors.card,
     paddingHorizontal: 16,
     paddingVertical: 8,
+    justifyContent: 'center',
+    alignItems: 'center',
     borderRadius: 20,
     marginRight: 8,
     borderWidth: 1,
